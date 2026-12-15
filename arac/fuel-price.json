@@ -1,11 +1,11 @@
 {
   "il": 34,
   "ilName": "İstanbul",
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "source": "Opet · İstanbul Avrupa (ilçe medyanı)",
   "prices": {
-    "motorin": 85.85,
-    "benzin": 74.81,
+    "motorin": 85.95,
+    "benzin": 74.94,
     "lpg": null
   }
 }
